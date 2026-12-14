@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-23",
+  "updated": "2026-12-14",
   "items": [
     {
       "id": "december-booking",
@@ -127,7 +127,7 @@
     {
       "id": "biowave",
       "date": "2026-11",
-      "image": "images/bor-curls.jpg",
+      "image": "images/biowave-curls.jpg",
       "tag": {
         "uk": "Нова послуга",
         "ru": "Новая услуга",
@@ -149,9 +149,9 @@
         "en": "Long-lasting volume and texture. Your barber will match the perm to your length and style."
       },
       "alt": {
-        "uk": "Барберка сушить кучері клієнта дифузором",
-        "ru": "Барбер сушит кудри клиента диффузором",
-        "en": "A barber dries a client’s curls with a diffuser"
+        "uk": "Світлі кучері клієнта після біозавивки",
+        "ru": "Светлые кудри клиента после биозавивки",
+        "en": "A client’s light curls after a perm"
       },
       "until": "2026-12-31"
     }
